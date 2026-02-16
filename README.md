@@ -4,20 +4,19 @@
 
 <h1 align="center">Students for Palestine</h1>
 
-Students for Palestine is a student organization dedicated to raising awareness
-about the Palestinian people's struggle for freedom, justice, and
-self-determination.
+Students for Palestine is a student organization advocating for Palestinian
+freedom, justice, and self-determination.
 
-We consist of students from various studies and backgrounds united in our
-solidarity with Palestine. We organize lectures, film screenings, and develop
-and maintain our digital infrastructure.
+We're students from diverse disciplines and backgrounds, united in solidarity 
+with Palestine. Through lectures, seminars, demonstrations, and other events, we
+work to educate, engage, and raise awareness in our local communities. 
 
 ## Get Involved
 
-You can find us on [Facebook](https://facebook.com/studenterforpalestina) and
-[Instagram](https://instagram.com/studenterforpalestina), or read more on our
-[wiki](https://wiki.studenterforpalestina.no).
+Follow us on [Facebook](https://www.facebook.com/profile.php?id=100087592323689)
+and [Instagram](https://instagram.com/studenterforpalestina.trd), or explore our
+[wiki](https://wiki.studenterforpalestina.no) to learn more.
 
 Registered members can join our [Zulip](https://studenterforpalestina.zulipchat.com)
-for discussion. For other inquiries, please reach the board at
+for discussion. For other inquiries, contact the board at 
 [styret@studenterforpalestina.no](mailto:styret@studenterforpalestina.no).
