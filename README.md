@@ -1,8 +1,4 @@
-<p align="center">
-    <img src="assets/logo.png" alt="Students for Palestine" width="200">
-</p>
-
-<h1 align="center">Students for Palestine</h1>
+# Students for Palestine
 
 Students for Palestine is a student organization advocating for Palestinian
 freedom, justice, and self-determination.
